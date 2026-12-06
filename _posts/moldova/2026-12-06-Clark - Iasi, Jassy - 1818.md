@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Antique Steel Engraving: Clark - Iasi, Jassy - 1818"
-date: 2026-12-2206
+date: 2026-12-06
 categories: [moldova]
 tags: [moldova]
 description: "A historic Beyer steel engraving showing Iasi, Jassy, published around 1818."
@@ -67,5 +67,5 @@ Artistic Specialty & Major Works
 	• Views in Scotland (1824–1825), a celebrated series of Scottish town panoramas published under the patronage of King George IV.
 
 	• Field Sports &c. of the Native Inhabitants of New South Wales (1813).
-    
+
 	• A Practical Essay on the Art of Colouring and Painting Landscapes (1807) and A Practical Illustration of Gilpin's Day (1824), instructional treatises on watercolor technique.
