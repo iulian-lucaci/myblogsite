@@ -2,8 +2,8 @@
 layout: post
 title: "Antique Copper Engraving: Franz Joseph Sulzer - Mappa von der Oestereich: Moldau oder sogenannten Buckoviner-District - 1781"
 date: 2026-12-25
-categories: [bukovina]
-tags: [Bukovina]
+categories: ["bukovina"]
+tags: ["Bukovina"]
 description: "A historic 1781 copperplate engraving showing Austrian Moldavia (Bukovina), published in Franz Joseph Sulzer's Geschichte des transalpinischen Daciens."
 excerpt: "An 18th-century copperplate map of the Bukovina District (Austrian Moldavia), 1781."
 background: '/img/posts/bukovina/2026-12-25-Sulzer - Buckoviner-District - 1781.jpg'

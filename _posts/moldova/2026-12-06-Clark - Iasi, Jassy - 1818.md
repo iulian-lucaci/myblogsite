@@ -2,8 +2,8 @@
 layout: post
 title: "Antique Steel Engraving: Clark - Iasi, Jassy - 1818"
 date: 2026-12-06
-categories: [moldova]
-tags: [moldova]
+categories: ["moldova"]
+tags: ["Moldova"]
 description: "A historic Beyer steel engraving showing Iasi, Jassy, published around 1818."
 excerpt: "A 19th-century steel engraving of Iasi, Jassy."
 background: '/img/posts/moldova/2026-12-06-Clark - Iasi, Jassy - 1818.jpg'
